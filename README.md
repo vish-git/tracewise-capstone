@@ -11,6 +11,8 @@
 ## Demo honesty
 This version is a deterministic, local simulation. It does **not** call a live LLM or search the web. The purpose is to demonstrate orchestration, state management, traceability and quality gates without requiring paid API keys. A future extension can replace the deterministic planner/researcher/writer steps with real model adapters.
 
+Live : https://tracewise-capstone-jpmw3gpnfyratm9phqd5dr.streamlit.app/
+
 ## Run locally
 
 ```bash
@@ -32,14 +34,6 @@ Open the local URL printed by Streamlit (usually http://localhost:8501).
 pytest -q
 ```
 
-## Deploy free with Streamlit Community Cloud
-
-1. Create a public GitHub repository named `tracewise-capstone`.
-2. Upload all files in this project (keep `app.py`, `core.py`, `requirements.txt` at the repository root).
-3. Open https://share.streamlit.io/ and sign in with GitHub.
-4. Choose **Create app**, select your repository and branch (`main`).
-5. Set the main file path to `app.py`, then deploy.
-6. When the app is live, copy its public URL.
 
 ## Suggested next upgrades
 1. Add a real LLM provider behind a provider-independent adapter.
