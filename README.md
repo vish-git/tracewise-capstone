@@ -41,14 +41,6 @@ pytest -q
 5. Set the main file path to `app.py`, then deploy.
 6. When the app is live, copy its public URL.
 
-## Submit for review
-
-- **Project title:** TraceWise — Multi-Agent Research QA
-- **Public GitHub repo:** `https://github.com/<your-github-username>/tracewise-capstone`
-- **Live demo:** `<your-streamlit-app-url>`
-- **What it does:** Demonstrates a multi-agent research-to-report workflow with independent agent budgets, deduplicated source memory, citation and evidence checks, execution traces, and a quality evaluation gate.
-- **Name to show:** Vishwanath PH (edit this if you prefer another display name)
-
 ## Suggested next upgrades
 1. Add a real LLM provider behind a provider-independent adapter.
 2. Add web search with URL and quote capture.
