@@ -8,7 +8,7 @@
 - evaluation threshold / publish gate
 - downloadable JSON execution traces
 
-## Demo honesty
+## Demo 
 This version is a deterministic, local simulation. It does **not** call a live LLM or search the web. The purpose is to demonstrate orchestration, state management, traceability and quality gates without requiring paid API keys. A future extension can replace the deterministic planner/researcher/writer steps with real model adapters.
 
 Live : https://tracewise-capstone-jpmw3gpnfyratm9phqd5dr.streamlit.app/
